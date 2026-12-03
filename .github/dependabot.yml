@@ -1,6 +1,8 @@
 version: 2
 updates:
   - package-ecosystem: "docker"
+    assignees:
+      - "liamniou"
     directories:
       - "/"
       - "/notifier"
@@ -8,6 +10,8 @@ updates:
       interval: "weekly"
       day: "monday"
   - package-ecosystem: "pip"
+    assignees:
+      - "liamniou"
     directories:
       - "/"
       - "/notifier"
@@ -16,11 +20,15 @@ updates:
       day: "monday"
     versioning-strategy: "increase"
   - package-ecosystem: "npm"
+    assignees:
+      - "liamniou"
     directory: "/frontend"
     schedule:
       interval: "weekly"
       day: "monday"
   - package-ecosystem: "github-actions"
+    assignees:
+      - "liamniou"
     directory: "/"
     schedule:
       interval: "monthly"
